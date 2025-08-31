@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0"
+    class="in-text" version="1.0" demote-non-dropping-particle="sort-only">
+  <info>
+    <title>Vancouver (Modified for MJPHM)</title>
+    <id>http://www.zotero.org/styles/vancouver-mjphm</id>
+    <link href="http://www.zotero.org/styles/vancouver" rel="template"/>
+    <link href="https://editor.mendeley.com/" rel="self"/>
+    <author>
+      <name>Custom Style for Malaysian Journal of Public Health Medicine</name>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="medicine"/>
+    <updated>2025-08-30T00:00:00+00:00</updated>
+    <summary>Modified Vancouver style for MJPHM: italics for journal names, superscript references before punctuation, single spacing.</summary>
+  </info>
+
+  <!-- Citation: superscript numbers before punctuation -->
+  <citation collapse="citation-number">
+    <sort>
+      <key variable="citation-number"/>
+    </sort>
+    <layout vertical-align="sup" delimiter=",">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliography formatting -->
+  <bibliography et-al-min="4" et-al-use-first="3" line-spacing="1" entry-spacing="1" second-field-align="flush">
+    <layout>
+      <text variable="author" suffix=". "/>
+      <text variable="title" suffix=". "/>
+      <text variable="container-title" font-style="italic"/>
+      <text variable="issued" prefix=" " suffix=";"/>
+      <text variable="volume" suffix=":"/>
+      <text variable="page"/>
+      <text variable="URL" prefix=". Available from: "/>
+    </layout>
+  </bibliography>
+</style>
